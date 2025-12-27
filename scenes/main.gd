@@ -53,12 +53,13 @@ func _on_start_timer_timeout() -> void:
 func _on_difficulty_timer_timeout() -> void:
 	if $MobTimer.wait_time > 0.2:
 		$MobTimer.wait_time -= 0.2
+		
 		$HUD.show_timed_message("Difficulty Increased!", 1.0)
 	else:
 		$DifficultyTimer.stop()
 	
 	if $ScoreTimer.wait_time > 0.5:
-		$ScoreTimer.wait_time -= 0.2
+			$ScoreTimer.wait_time -= 0.2
 	
 	
 
